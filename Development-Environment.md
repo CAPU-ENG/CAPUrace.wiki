@@ -2,7 +2,7 @@
 
 > This page is mostly for development environment setup.
 > You are supposed to config LAMP/MAMP environment successfully, if not, please ask Google or someone else for help. 
-> And you are also supposed to use Mac OSX, if not, the path may be a little different.
+> And you are also supposed to use Mac OS X, if not, the path may be a little different.
 
 ## Apache configuration
 
