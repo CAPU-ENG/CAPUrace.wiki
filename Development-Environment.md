@@ -7,12 +7,13 @@
 ## Apache configuration
 
 Create a new configuration file `capurace.conf` with following content under `/etc/apache2/other/`.
+Remember to replace `<path/to/capurace>` with the path to your local capurace codebase. e.g. For me, it's `/Users/huxuan/Code/capurace`.
 
 ```
 <VirtualHost *:80>
   ServerName capurace
-  DocumentRoot /Users/huxuan/Code/capurace
-  <Directory /Users/huxuan/Code/capurace>
+  DocumentRoot [path/to/capurace]
+  <Directory [path/to/capurace]>
     Require all granted
   </Directory>
 </VirtualHost>
