@@ -38,7 +38,7 @@ Open `/etc/php.ini` and look for `mysql.default_socket`.
 ```
 sudo vi /etc/php.ini
 ```
-The default of `mysql.default_socket` is `/var/mysql/mysql.sock`. You should change it to the socket path - it was `/tmp/mysql.sock` in my case.
+The default of `mysql.default_socket` is `/var/mysql/mysql.sock`. You should change it to the correct socket path - it was `/tmp/mysql.sock` in my case.
 To get the path, logging in MySQL and run:
 ```
 show variables like '%socket%';
