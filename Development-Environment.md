@@ -26,3 +26,30 @@ Add the following line at the end of `/etc/hosts`.
 ```
 127.0.0.1	capurace
 ```
+
+## Configuring PHP5 with MySQL support on MacOS - /etc/php.ini
+If you are using MacOS, you may need to do the following steps.
+
+In `/etc` there is a `/etc/php.ini` file. If not, run the following command at first:
+```
+sudo cp /etc/php.ini.default /etc/php.ini
+```
+Open `/etc/php.ini` and look for `mysql.default_socket`.
+```
+sudo vi /etc/php.ini
+```
+The default of `mysql.default_socket` is `/var/mysql/mysql.sock`. You should change it to the socket path - it was `/tmp/mysql.sock` in my case.
+To get the path, logging in MySQL and run:
+```
+show variables like '%socket%';
+```
+
+Find `mysql.default_socket` and `mysqli.default_socket` and change its value:
+```
+mysql.default_socket = /tmp/mysql.sock
+mysqli.default_socket = /tmp/mysql.sock
+```
+Finally restart Apache
+```
+sudo apachectl restart 
+```
